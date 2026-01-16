@@ -1,0 +1,150 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Inicio">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Hero Section -->
+    <section class="text-center mb-16 animate-[fadeIn_0.6s_ease-out]">
+      <h1 class="text-5xl font-bold text-gray-900 mb-4">
+        MediaLab <span class="text-blue-600">Accesible</span>
+      </h1>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">Demostrador técnico de buenas prácticas en el tratamiento e integración de contenidos multimedia para la web</p>
+    </section>
+
+    <!-- Objetivo del Proyecto -->
+    <section class="bg-white rounded-lg shadow-lg p-8 mb-12 animate-[fadeIn_0.8s_ease-out]">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="text-4xl">🎯</span>
+        Objetivo del Proyecto
+      </h2>
+      <div class="prose prose-lg max-w-none text-gray-700">
+        <p class="mb-4">
+          <strong>MediaLab Accesible</strong> es una aplicación web desarrollada con el propósito de demostrar la implementación correcta de contenidos multimedia en entornos web modernos,
+          poniendo especial énfasis en:
+        </p>
+        <ul class="list-disc list-inside space-y-2 mb-4">
+          <li><strong>Accesibilidad</strong>: Navegación completa por teclado, textos alternativos descriptivos y contraste adecuado</li>
+          <li><strong>Optimización de imágenes</strong>: Formatos modernos (WebP, AVIF), tamaños adecuados y carga eficiente</li>
+          <li><strong>Rendimiento</strong>: Lazy loading, compresión y mejores prácticas de carga</li>
+          <li><strong>Licencias</strong>: Uso responsable de recursos libres respetando derechos de autor</li>
+          <li><strong>Diseño consistente</strong>: Sistema de diseño coherente con guía de estilos clara</li>
+        </ul>
+        <p>
+          Este proyecto utiliza <strong>Astro</strong> como framework base, <strong>React</strong> para componentes interactivos y <strong>Tailwind CSS</strong> para el diseño, combinando
+          lo mejor de cada tecnología para crear una experiencia web óptima.
+        </p>
+      </div>
+    </section>
+
+    <!-- Guía de Estilo -->
+    <section class="bg-white rounded-lg shadow-lg p-8 mb-12 animate-[fadeIn_1s_ease-out]">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+        <span class="text-4xl">🎨</span>
+        Guía de Estilo
+      </h2>
+
+      <!-- Paleta de Colores -->
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Paleta de Colores</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="text-center">
+            <div class="w-full h-24 bg-blue-600 rounded-lg shadow-md mb-2"></div>
+            <p class="font-semibold">Primary</p>
+            <p class="text-sm text-gray-600">#2563eb</p>
+          </div>
+          <div class="text-center">
+            <div class="w-full h-24 bg-violet-600 rounded-lg shadow-md mb-2"></div>
+            <p class="font-semibold">Secondary</p>
+            <p class="text-sm text-gray-600">#7c3aed</p>
+          </div>
+          <div class="text-center">
+            <div class="w-full h-24 bg-amber-500 rounded-lg shadow-md mb-2"></div>
+            <p class="font-semibold">Accent</p>
+            <p class="text-sm text-gray-600">#f59e0b</p>
+          </div>
+          <div class="text-center">
+            <div class="w-full h-24 bg-gray-900 rounded-lg shadow-md mb-2"></div>
+            <p class="font-semibold">Text</p>
+            <p class="text-sm text-gray-600">#111827</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tipografía -->
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Tipografía</h3>
+        <div class="space-y-3">
+          <div>
+            <p class="text-sm text-gray-600 mb-1">Familia tipográfica</p>
+            <p class="text-lg font-medium">System Font Stack: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded">
+            <h1 class="text-4xl font-bold mb-2">Heading 1 - 2.5rem / Bold</h1>
+            <h2 class="text-3xl font-bold mb-2">Heading 2 - 2rem / Bold</h2>
+            <h3 class="text-2xl font-bold mb-2">Heading 3 - 1.5rem / Bold</h3>
+            <p class="text-base">Body Text - 1rem / Regular - Line height 1.6</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Componentes Reutilizables -->
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Componentes Reutilizables</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold mb-2">Botón Principal</p>
+            <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors shadow-md"> Ejemplo de botón </button>
+          </div>
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold mb-2">Botón Secundario</p>
+            <button class="bg-white text-blue-600 border-2 border-blue-600 px-6 py-3 rounded-lg font-medium hover:bg-blue-50 transition-colors"> Ejemplo de botón </button>
+          </div>
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold mb-2">Card / Tarjeta</p>
+            <div class="bg-white rounded-lg shadow-md p-4 border border-gray-200">
+              <p class="text-gray-700">Contenedor con sombra y bordes redondeados</p>
+            </div>
+          </div>
+          <div class="border border-gray-200 rounded-lg p-4">
+            <p class="font-semibold mb-2">Badge / Etiqueta</p>
+            <div class="flex gap-2">
+              <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Naturaleza</span>
+              <span class="bg-violet-100 text-violet-800 px-3 py-1 rounded-full text-sm font-medium">Arquitectura</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sistema de Espaciado -->
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Sistema de Espaciado</h3>
+        <div class="bg-gray-50 p-6 rounded-lg">
+          <p class="mb-4 text-gray-700">Utilizamos el sistema de espaciado de Tailwind CSS basado en múltiplos de 0.25rem (4px):</p>
+          <div class="space-y-2">
+            <div class="flex items-center gap-4">
+              <div class="w-24 text-right text-sm font-mono text-gray-600">gap-2 (8px)</div>
+              <div class="bg-blue-200 h-8" style="width: 8px;"></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-24 text-right text-sm font-mono text-gray-600">gap-4 (16px)</div>
+              <div class="bg-blue-300 h-8" style="width: 16px;"></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-24 text-right text-sm font-mono text-gray-600">gap-6 (24px)</div>
+              <div class="bg-blue-400 h-8" style="width: 24px;"></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-24 text-right text-sm font-mono text-gray-600">gap-8 (32px)</div>
+              <div class="bg-blue-500 h-8" style="width: 32px;"></div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-24 text-right text-sm font-mono text-gray-600">gap-12 (48px)</div>
+              <div class="bg-blue-600 h-8" style="width: 48px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

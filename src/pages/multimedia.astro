@@ -1,0 +1,77 @@
+---
+import Layout from "../layouts/Layout.astro";
+import VideoPlayer from "../components/VideoPlayer";
+import "../styles/multimedia.css";
+---
+
+<Layout title="Multimedia" description="Página dedicada a contenido multimedia accesible con audio y vídeo optimizados para la web">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Introducción -->
+    <section class="bg-white rounded-lg shadow-lg p-8 mb-12 animate-[fadeIn_0.8s_ease-out]">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">Contenido Multimedia</h2>
+      <div class="prose prose-lg max-w-none text-gray-700">
+        <p class="mb-4">
+          Esta sección presenta recursos multimedia optimizados para la web, siguiendo las mejores prácticas de
+          <strong>accesibilidad</strong>, <strong>rendimiento</strong> y <strong>compatibilidad</strong>. Todos los archivos han sido tratados con herramientas profesionales de
+          edición para garantizar la mejor experiencia de usuario.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección de Video -->
+    <section class="bg-white rounded-lg shadow-lg p-8 mb-12 animate-[fadeIn_1s_ease-out]">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">Contenido de Vídeo</h2>
+
+      <!-- Video Player -->
+      <VideoPlayer
+        client:load
+        videoSrc="/media/457019_United_States_Fish_And_Wildlife_Service_USFWS_1920x1080.mp4"
+        subtitlesSrc="/media/video-subtitles.vtt"
+        title="Vídeo de demostración de vida silvestre - US Fish and Wildlife Service"
+      />
+
+      <!-- Información sobre el formato de Video -->
+      <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
+        <h3 class="text-2xl font-semibold text-gray-900 mb-4">📋 Detalles Técnicos del Vídeo</h3>
+        <div class="space-y-3 text-gray-700">
+          <p>
+            <strong class="text-blue-600">Fuente:</strong> US Fish and Wildlife Service (Dominio Público)
+          </p>
+          <p>
+            <strong class="text-blue-600">Formato:</strong> MP4 (H.264/AVC)
+          </p>
+          <p>
+            <strong class="text-blue-600">Resolución original:</strong> 1920x1080 píxeles (Full HD)
+          </p>
+          <p>
+            <strong class="text-blue-600">Tamaño del archivo:</strong> 62.85 MB
+          </p>
+          <p>
+            <strong class="text-blue-600">Códec de video:</strong> H.264 (MPEG-4 AVC)
+          </p>
+          <p>
+            <strong class="text-blue-600">Códec de audio:</strong> AAC
+          </p>
+          <p>
+            <strong class="text-blue-600">Duración:</strong> Aproximadamente 30 segundos
+          </p>
+          <p>
+            <strong class="text-blue-600">Herramientas utilizadas:</strong>
+            El vídeo fue descargado desde Pixabay (contenido de dominio público) y se mantiene en su formato original para preservar la calidad. Los reproductores HTML5 modernos optimizan
+            automáticamente la reproducción según el dispositivo y la conexión del usuario.
+          </p>
+          <p class="pt-3 border-t border-blue-200">
+            <strong class="text-blue-600">Motivos de elección del formato:</strong>
+          </p>
+          <ul class="list-disc list-inside ml-4 space-y-1">
+            <li><strong>MP4 (H.264):</strong> Formato universal con soporte en todos los navegadores y dispositivos modernos</li>
+            <li><strong>Full HD:</strong> Mantiene la calidad original para ofrecer la mejor experiencia visual</li>
+            <li><strong>Códec H.264:</strong> Excelente balance entre calidad y compresión, ampliamente soportado</li>
+            <li><strong>Subtítulos VTT:</strong> Mejoran la accesibilidad para usuarios con discapacidad auditiva</li>
+            <li><strong>Licencia libre:</strong> Contenido de dominio público del US Fish and Wildlife Service, disponible en Pixabay</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
